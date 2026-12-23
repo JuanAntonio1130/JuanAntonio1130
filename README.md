@@ -1,53 +1,69 @@
-# 👋 Bonjour, je suis Juan Antonio Nvara Roku
+# 👋 Hola, soy Juan Antonio Nvara Roku
 
-🎓 Étudiant en **5ᵉ et dernière année de génie informatique** à l’École Marocaine d’Ingénierie (EMG), Rabat.  
-🔐 Passionné par la **cybersécurité offensive & défensive** et les **réseaux informatiques**.
+<div align="center">
 
----
+**Estudiante de Ingeniería Informática · Ciberseguridad · Redes**
 
-## 🛡️ À propos de moi
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Juan_Antonio_Nvara_Roku-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-antonio-nvara-roku-02abba229)
+[![GitHub](https://img.shields.io/badge/GitHub-JuanAntonio1130-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JuanAntonio1130)
 
-- 💣 Expérience en **hacking éthique**, tests de pénétration, reconnaissance réseau et exploitation de vulnérabilités.  
-- 🐧 Solides compétences en administration **système et réseau sous Linux** (Debian, Kali).  
-- 🔍 Connaissances en **analyse forensique**, cryptographie, et détection d’intrusions.  
-- 🛠️ Pratique assidue d’outils de sécurité tels que : `Nmap`, `Wireshark`, `Metasploit`, `Burp Suite`, `Hydra`, `John the Ripper`, etc.
-- 🎯 Certifications en préparation : `Certified Ethical Hacker (CEH)` et `Cisco CCNA`.  
-- 👨‍💻 Participation régulière à des labs sur **TryHackMe**, **Hack The Box** et Cisco Packet Tracer.
+</div>
+
+🎓 Estoy cursando el **5.º y último año de Ingeniería Informática** en la École Marocaine d’Ingénierie (EMG), en Rabat.
+🔐 Me apasionan la **ciberseguridad ofensiva y defensiva**, la seguridad de redes y la resolución de retos técnicos.
 
 ---
 
-## 🛠️ Compétences techniques
+## 🛡️ Sobre mí
 
-### 🔐 Cybersécurité
-- Pentesting (basique & intermédiaire), énumération, scanning, exploitation.
-- Analyse de logs, sécurité des applications web, injections SQL.
-- Sensibilisation à la sécurité, sécurisation de services Linux et réseaux.
-
-### 🌐 Réseaux
-- Conception et simulation de réseaux (Cisco Packet Tracer).
-- Protocoles : TCP/IP, DNS, DHCP, FTP, SSH.
-- Pare-feu, VLAN, NAT, routage de base.
-
-### 🧰 Outils & Environnements
-- **Offensif** : `Metasploit`, `Nikto`, `Hydra`, `Burp Suite`
-- **Défensif** : `Wireshark`, `Suricata`, `Fail2ban`
-- **Forensique** : `Autopsy`, `Volatility`, `OSQuery`
-- **Langages** : Python (scripts automatisés), Bash, SQL
+- 💣 Experiencia con hacking ético, pruebas de penetración, reconocimiento de redes y explotación de vulnerabilidades.
+- 🐧 Administración de sistemas y redes en Linux, especialmente **Debian** y **Kali Linux**.
+- 🔍 Interés práctico en análisis forense, criptografía y detección de intrusiones.
+- 🧪 Laboratorios continuos en **TryHackMe**, **Hack The Box** y **Cisco Packet Tracer**.
+- 🎯 Formación en marcha hacia las certificaciones **CEH**, **eJPT** y **CCNA**.
 
 ---
 
-## 🎯 Objectifs actuels
+## 🛠️ Competencias técnicas
 
-- Renforcer mes compétences en **pentesting avancé** et **analyse forensique**.  
-- Obtenir les certifications **CEH**, **eJPT** et **CCNA**.  
-- Contribuer à des projets open-source liés à la sécurité.
+### 🔐 Ciberseguridad
+
+- Pentesting básico e intermedio.
+- Enumeración, escaneo y explotación de vulnerabilidades.
+- Análisis de logs y seguridad de aplicaciones web.
+- Inyección SQL y técnicas comunes de ataque web.
+- Seguridad y protección de servicios Linux y redes.
+
+### 🌐 Redes
+
+- Diseño y simulación de redes con Cisco Packet Tracer.
+- TCP/IP, DNS, DHCP, FTP y SSH.
+- Firewalls, VLAN, NAT y enrutamiento básico.
+
+### 🧰 Herramientas
+
+| Área | Tecnologías |
+|---|---|
+| **Ofensiva** | Metasploit, Nmap, Nikto, Hydra, Burp Suite |
+| **Defensiva** | Wireshark, Suricata, Fail2ban |
+| **Análisis forense** | Autopsy, Volatility, OSQuery |
+| **Automatización** | Python, Bash |
+| **Datos** | SQL |
 
 ---
 
-## 🔗 Liens utiles
+## 🎯 Objetivos actuales
 
-- 🔗 [LinkedIn](https://www.linkedin.com/in/juan-antonio-nvara-roku-02abba229)
+- Profundizar en pentesting avanzado y análisis forense.
+- Obtener las certificaciones **CEH**, **eJPT** y **CCNA**.
+- Contribuir a proyectos de código abierto relacionados con la ciberseguridad.
+- Participar en retos de seguridad y entornos prácticos de red.
 
 ---
 
-📬 *Toujours ouvert aux opportunités en cybersécurité, aux collaborations techniques, et aux projets réseau & sécurité !* 🔍💻
+## 🤝 Conectemos
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_profesional-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-antonio-nvara-roku-02abba229)
+[![GitHub](https://img.shields.io/badge/GitHub-Proyectos-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/JuanAntonio1130)
+
+Siempre estoy abierto a colaborar en proyectos de ciberseguridad, redes y tecnología.

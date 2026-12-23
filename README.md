@@ -49,6 +49,18 @@
 
 ---
 
+## 💻 Programación y desarrollo web
+
+- **Backend:** desarrollo con **Python y Django**, **C# y ASP.NET Core MVC**, y **PHP con CodeIgniter**. Experiencia práctica con modelos, vistas, formularios, operaciones CRUD y APIs.
+- **Frontend:** creación de interfaces con **HTML5, CSS3 y JavaScript**, además de plantillas de Django, Razor y Twig.
+- **Bases de datos:** trabajo con SQLite y SQL Server mediante Entity Framework Core; también manejo PostgreSQL, MySQL y MongoDB.
+- **Proyectos web:**
+  - [**Blog con Django**](https://github.com/JuanAntonio1130/django-blog): gestión de artículos con operaciones para crear, consultar, modificar y eliminar contenido.
+  - [**Gestión de pedidos con ASP.NET Core MVC**](https://github.com/JuanAntonio1130/Gestion_Commandes3): administración de clientes, productos y pedidos, con persistencia mediante Entity Framework Core y generación de facturas en PDF.
+  - [**CRM con CodeIgniter**](https://github.com/JuanAntonio1130/crm-local): aplicación de gestión comercial con módulos para proyectos, prospectos y productos, además de una API JSON.
+
+---
+
 ## 🛠️ Competencias técnicas
 
 ### 🔐 Ciberseguridad
